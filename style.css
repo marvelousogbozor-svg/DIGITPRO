@@ -1,0 +1,551 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: rgb(235, 235, 236);
+    width: 100vw;
+    height: 100vh;
+}
+
+
+main{
+    display: flex;
+    flex-direction: row;
+    width: 1200px;
+    height: 600px;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: auto;
+    margin-top: 20px;
+
+}
+
+main .right{
+    background-color: goldenrod;
+    width: 60%;
+    height: 95%;
+    border-radius: 20px 20px 20px 20px;
+    margin: 10px;
+    overflow-y: scroll;
+}
+main .left{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+    width: 40%;
+    height: 95%;
+    border-radius: 20px 20px 20px 20px;
+    margin-left: 70px;
+    font-size: 2.5rem
+}
+
+.left .int1{
+    margin-left: 50px;
+    color: goldenrod;
+}
+.left .int2{
+    margin-left: 0px;
+    color: brown;
+}
+.left .int3{
+    margin-left: 50px;
+    color: goldenrod;
+}
+.left .int4{
+    margin-left: 0px;
+    color: brown;
+
+}
+/*the styling of the form*/
+.formIntro{
+    background-color: brown;
+    padding: 10px;
+    text-align: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+form div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 5px 0px;
+}
+
+form input{
+    padding: 10px;
+    width: 250px;
+    height: 40px;
+    border-radius: 5px;
+    border: 0px;
+    margin: 0px 0px;
+}
+
+
+form textarea{
+    padding: 5px;
+    width: 220px;
+    height: 50px;
+    border-radius: 5px;
+    border: 0px;
+    margin: 0px 0px;
+}
+
+
+
+/*Submit and reset button*/
+form .reset_submit{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+form #reset, form #submit{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100px;
+    height: 30px;
+}
+
+form #reset{
+    background-color: rgb(255, 0, 0);
+    color: white;
+    width: 100px;
+    height: 30px;
+}
+
+form #submit{
+    background-color: green;
+    width: 200px;
+    height: 30px;
+}
+
+form #reset:hover{
+    background-color: rgba(255, 0, 0, 0.8);
+}
+
+form #submit:hover{
+    background-color: rgba(0, 128, 0, 0.8);
+} 
+
+/**the color pallet**/
+
+.colorPallet{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.colorPallet div{
+    height: 50px;
+    width: 50px;
+    border-radius: 20px;
+}
+
+.colorPallet .green{
+    background-color: green;
+} 
+
+.colorPallet .blue{
+    background-color: blue;
+} 
+
+.colorPallet .black{
+    background-color: black;
+} 
+
+.colorPallet .red{
+    background-color: red;
+} 
+
+
+.colorPallet .purple{
+    background-color: purple;
+} 
+
+
+/**this is the styling of the card**/
+#cardArea{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+    margin: 10px 0px;
+}
+
+.profileCard{
+    border: 2px solid rgb(3, 3, 3);
+    height: 670px;
+    width: 470px;
+    background-color: #ece6e6;
+    padding: 10px;
+}
+
+.personal_info{
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: goldenrod;
+    height: 120px;
+    gap: 30px;
+    border-radius: 0px;
+}
+
+#nameDisplay {
+    font-size: 1.5rem;
+    overflow-wrap: normal;
+}
+
+.name_prof_loca{
+    color: #ffffff;
+    width: 150px;
+}
+.personal_info img{
+    border-radius: 0px;
+    border: 0px;
+}
+
+.bio{
+    padding: 10px;
+}
+
+.professional_info{
+    padding: 0px 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.col1, .col2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.contact div{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.socialMedia div{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+.conclusion{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: goldenrod;
+    width: 440PX;
+    height: 30px;
+    color: white;
+}
+
+.down_share{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px;
+}
+
+#downloadBtn, #shareBtn{
+    width: 130px;
+    height: 44px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+#downloadBtn{
+    background-color: green;
+}
+
+#shareBtn{
+    background-color: goldenrod;
+}
+
+
+#downloadBtn:hover{
+    background-color: darkgreen;
+}
+
+#shareBtn:hover{
+    background-color: darkgoldenrod;
+}
+#LM , #DM{
+    position: fixed;
+}
+
+
+/*this is for the mobile responsiveness*/
+
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    height: auto;
+    min-height: 100vh;
+    padding-bottom: 20px;
+}
+
+.personal_info img {
+    object-fit: cover;
+}
+
+#LM, #DM {
+    z-index: 100;
+}
+
+/* ---------- TABLET (1024px) ---------- */
+@media (max-width: 1024px) {
+    main {
+        width: 95%;
+        height: auto;
+        min-height: 600px;
+    }
+
+    main .left {
+        margin-left: 20px;
+        font-size: 2rem;
+    }
+
+    .left .int1,
+    .left .int2,
+    .left .int3,
+    .left .int4 {
+        margin-left: 0;
+    }
+
+    main .right {
+        overflow-x: hidden;
+    }
+
+    form input {
+        width: 90%;
+        max-width: 280px;
+    }
+
+    form textarea {
+        width: 90%;
+        max-width: 280px;
+    }
+}
+
+/* ---------- SMALL TABLET AND PHONE (900px)*/
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+        width: 94%;
+        height: auto;
+        margin: 55px auto 15px;
+    }
+
+    main .left {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 15px 10px;
+        font-size: 1.8rem;
+    }
+
+    main .right {
+        width: 94%;
+        height: auto;
+        margin: 0 auto 15px;
+        padding-bottom: 15px;
+        overflow: hidden;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    form input,
+    form textarea {
+        width: 85%;
+        max-width: 320px;
+    }
+
+    form input {
+        height: 40px;
+    }
+
+    form textarea {
+        height: 80px;
+    }
+
+    form .reset_submit {
+        flex-wrap: wrap;
+        margin-top: 10px;
+    }
+
+    form #reset,
+    form #submit {
+        width: 130px;
+        height: 40px;
+    }
+
+    .colorPallet {
+        flex-wrap: wrap;
+    }
+
+    #cardArea {
+        width: 100%;
+        padding: 0 8px;
+    }
+
+    .profileCard,
+    .conclusion {
+        width: 100%;
+        max-width: 470px;
+    }
+
+    .profileCard {
+        height: auto;
+    }
+
+    .profileCard h3,
+    .profileCard h4,
+    .profileCard p {
+        overflow-wrap: anywhere;
+    }
+
+    .down_share {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #downloadBtn,
+    #shareBtn {
+        width: 120px;
+        height: 40px;
+    }
+}
+
+/* ---------- PHONE (600px) ---------- */
+@media (max-width: 600px) {
+    main {
+        width: 96%;
+        border-radius: 15px;
+    }
+
+    main .left {
+        font-size: 1.5rem;
+    }
+
+    .formIntro {
+        font-size: 1.2rem;
+    }
+
+    .colorPallet div {
+        width: 40px;
+        height: 40px;
+    }
+
+    #cardIntro {
+        font-size: 1.4rem;
+    }
+
+    .profileCard {
+        padding: 8px;
+    }
+
+    .personal_info {
+        height: auto;
+        padding: 12px 8px;
+        gap: 12px;
+    }
+
+    .personal_info img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .name_prof_loca {
+        width: auto;
+        flex: 1;
+    }
+
+    #nameDisplay {
+        font-size: 1.2rem;
+        overflow-wrap: anywhere;
+    }
+
+    .bio,
+    .professional_info,
+    .contact div,
+    .socialMedia div {
+        font-size: 0.9rem;
+    }
+
+    .conclusion {
+        font-size: 0.8rem;
+    }
+}
+
+/* ---------- VERY SMALL PHONE (380px) ---------- */
+@media (max-width: 380px) {
+    main .left {
+        font-size: 1.3rem;
+    }
+
+    .personal_info img {
+        width: 65px;
+        height: 65px;
+    }
+
+    #nameDisplay {
+        font-size: 1rem;
+    }
+
+    .colorPallet div {
+        width: 34px;
+        height: 34px;
+    }
+}

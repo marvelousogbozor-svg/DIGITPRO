@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create youe digital profile and share it">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="LOGO.png" type="image/x-icon">
+    <title>DIGITPRO</title>
+</head>
+<body>
+    <!--The change of mode (Dark/Light)-->
+    <div class="LDM_Container">
+
+        <img src="LightMode.png" alt="Dark and light mode" id="LM" height="30" width="30" onclick="ToLight()" title="switch to Light mode" > 
+         
+        <img src="DarkMode.png" alt="Dark and light mode" id="DM" height="30" width="30" onclick="ToDark()" title="switch to Dark mode" >
+
+    </div>
+
+    <main id="main">
+
+        <div class="left">
+            <h1 class="int1">Create</h1>
+            <h1 class="int2">Your</h1>
+            <h1 class="int3">Digital</h1>
+            <h1 class="int4">Profile</h1>
+        </div>
+
+        <div class="right">
+            <h1 class="formIntro">Enter your profile info</h1>
+            <br>
+            <!--this the form -->
+            <form id="form">
+                <!--Personal information-->
+                <h2>Personal information</h2>
+
+                <div>
+                    <label for="username">Name</label>
+                    <input id="username" type="text" placeholder="Firstname and Lastname" required>
+                </div>
+
+                <div>
+                    <label for="profilePhoto">Profile picture</label>
+                    <input type="file" id="profilePhoto" accept="image/*" required>
+                </div>
+                
+                
+                <div>
+                    <label for="bio">Bio</label>
+                    <textarea id="bio" required>About you</textarea>
+                    
+                </div>
+
+                
+
+                <br><br>
+            <!-------------------------------------------------------------------->
+                <!--Contact information-->
+                <h2>Contact information</h2>
+
+                <div>
+                    <Label for="email">Email</Label>
+                    <input type="email" id="email" placeholder="example@gmail.com" required>
+                </div>
+                
+                <div>
+                    <label for="phoneno">Phone number</label>
+                    <input type="tel" id="phoneno"  placeholder="+234 800 000 0000" required>
+                </div>
+                
+                <div>
+                    <label for="whatsapp">Whatsapp</label>
+                    <input type="tel" id="whatsapp"  placeholder="+234 800 000 0000" required>
+                </div>
+                
+                <br><br>
+            <!-------------------------------------------------------------------->
+                <!--Social media-->
+                <h2>Social media</h2>
+
+                <div>
+                    <label for="facebook">Facebook</label>
+                    <input type="text" id="facebook" placeholder="username" required>
+                </div>
+
+                <div>
+                    <label for="instagram">Instagram</label>
+                    <input type="text" id="instagram" placeholder="username" required>
+                </div>
+                
+               <div>
+                    <label for="tiktok">Tiktok</label>
+                    <input type="text" id="tiktok" placeholder="username" required>
+               </div>
+
+                
+               <div>
+                    <label for="linkedin">Linkedin</label>
+                    <input type="text" id="linkedin" placeholder="username" required>
+               </div>
+                
+               <div>
+                    <label for="X">X(Twitter)</label>
+                    <input type="text" id="x" placeholder="username" required>
+               </div>
+                
+                <br><br>
+            <!-------------------------------------------------------------------->
+                <!--Professional informations-->
+                <h2>Professional informations</h2>
+
+                
+                <div>
+                    <label for="profession">Profession</label>
+                    <input type="text" id="profession" placeholder="eg. Graphic Designer" required>
+                </div>
+                
+                <div>
+                    <label for="skill">Skill</label>
+                    <input type="text" id="skill" placeholder="eg. Designing" required>
+                </div>
+
+                <div>
+                    <label for="profach">Professional achievements</label>
+                    <textarea  id="profach" required>... You can check my social media pages ...</textarea >
+                </div>
+
+                <div>
+                    <h2>Choose a colour for your card</h2>
+                    <div class="colorPallet">
+                        <div class="green" onclick="green()"></div>
+                        <div class="blue" onclick="blue()"></div>
+                        <div class="black" onclick="black()"></div>
+                        <div class="red" onclick="red()"></div>
+                        <div class="purple" onclick="purple()"></div>
+                    </div>
+                </div>
+
+                <div class="reset_submit">
+                    <input type="reset" id="reset">
+                    <input  type="submit" value="Create my card" id="submit">
+                </div>
+             
+
+            </form>
+            
+        </div>
+
+        
+    </main>
+    <br><hr><br>
+
+
+
+    <!--this is for the card-->
+    <div id="cardArea">
+        <h1 id="cardIntro" style="text-align: center; padding: 10px;">Your Digital Profile</h1>
+
+        <div id="profileCard" class="profileCard">
+            <!--personal info-->
+            <div class="personal_info">
+
+                <img id="profilePictureDisplay" src="LOGO.png" alt="Profile picture" height="100px" widtht="100px">
+                
+                <div class="name_prof_loca">
+                    <h1 id="nameDisplay">JOHN SMITH</h1>
+                </div>
+
+            </div>
+
+            <!--the bio of the user-->
+            <div class="bio">
+                <h3 style="color: brown;">BIO</h3>
+                <p id="bioDisplay">A creative professional passionate about design, technology and innovation</p>
+            </div>
+
+            <hr>
+
+            <!--professional information-->
+            <h3 style="color: brown;padding-left: 10px;">PROFESSIONAL INFORMATION</h3>
+            <div class="professional_info">
+                <div class="col1">
+                    <h4>Profession</h4>
+                    <h4>Skill</h4>
+                    <h4>Achievements</h4>
+                </div>
+                <div class="col2">
+                    <h3 id="professionDislplay">Graphic Designer</h3>
+                    <h3 id="skillDisplay">Design, Creativity</h3>
+                    <h3 id="achivementsDisplay">Creative Excellence</h3>
+                </div>
+            </div>
+
+            <hr>
+
+            <!--the contact info of the user-->
+            <div class="contact">
+                <h3 style="color: brown;padding-left: 10px;">CONTACT INFORMATION</h3>
+                <div>
+                    <h4 id="emailDisplay">Email: john@gmail.com</h4>
+                    <h4 id="phoneDisplay">phone: +234 800 0000</h4>
+                    <h4 id="whatsappDisplay">Whatsapp: +234 800 0000</h4>
+                </div>
+                
+            </div>
+
+            <hr>
+
+            <!--Social medial UR-->
+            <div class="socialMedia">
+                <h3 style="color: brown;padding-left: 10px;">Social Media</h3>
+                <div>
+                    <h4 id="facebookDisplay">Facebook: @johnsmith</h4>
+                    <h4 id="instagramDisplay">Instagram: @johnsmith</h4>
+                    <h4 id="linkedinDisplay">Linkedin: @johnsmith</h4>
+                    <h4 id="tiktokDisplay">TikTok: @johnsmith</h4>
+                    <h4 id="xDisplay">X: @johnsmith</h4>
+                </div>
+                
+            </div>
+
+            <div class="conclusion">
+                <p>PERSONAL DIGITAL PROFILE</p>
+            </div>
+
+            
+
+        </div>
+
+        <div class="down_share">
+            <button id="downloadBtn">Download</button>
+            <button id="shareBtn">Share</button>
+        </div>
+
+    </div>
+
+    <script src="html2canvas.min.js"></script>
+    <script src="script.js"></script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
