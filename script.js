@@ -66,7 +66,7 @@ const bioShow = document.getElementById("bioDisplay")
 
 const professionShow = document.getElementById("professionDislplay")
 const skillShow = document.getElementById("skillDisplay")
-const achivementsShow = document.getElementById("achivementsDisplay")
+
 
 const emailShow = document.getElementById("emailDisplay")
 const phoneShow = document.getElementById("phoneDisplay")
@@ -127,7 +127,7 @@ form.addEventListener("submit",function(event){
     bioShow.textContent = bio.value
     professionShow.textContent = profession.value
     skillShow.textContent = skill.value
-    achivementsShow.textContent = profach.value
+  
 
     emailShow.textContent = "Email: " + email.value
     phoneShow.textContent = "Phone: " + phoneno.value
